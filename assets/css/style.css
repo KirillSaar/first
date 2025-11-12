@@ -8,3 +8,7 @@
     margin: 0;
     box-sizing: inherit;
 }
+
+header {
+    background: #333;
+}
